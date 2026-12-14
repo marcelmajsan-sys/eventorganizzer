@@ -7,7 +7,7 @@ import type { ProjectId } from "@/lib/supabase/projects";
 
 const PROJECT_LABELS: Record<ProjectId, string> = {
   "2026": "CRO Commerce 2026",
-  "2025": "CRO Commerce 2025",
+  "2025": "CRO Commerce 2027",
 };
 
 function formatDate(iso: string): string {

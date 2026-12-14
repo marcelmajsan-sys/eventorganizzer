@@ -17,11 +17,11 @@ export const PROJECTS: Record<ProjectId, {
     conferenceDate: "2026-10-13",
   },
   "2025": {
-    label: "CRO Commerce 2025",
+    label: "CRO Commerce 2027",
     url: "https://bpybtjwdrnuufxmgczus.supabase.co",
     anonKey: "sb_publishable_ys-Q9yxUQ7Z53CoK68Y4sg_OeJ8OZEs",
     serviceKey: process.env.SUPABASE_SERVICE_ROLE_KEY_2025 ?? process.env.SUPABASE_SERVICE_ROLE_KEY!,
-    conferenceDate: "2025-06-10",
+    conferenceDate: "2027-10-19",
   },
 };
 
